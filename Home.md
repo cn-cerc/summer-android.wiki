@@ -33,3 +33,7 @@ private String lastModified;
 private boolean debug;
 ```
 * 然后根据此配置内容，进行作业
+
+### 灵活应用举例：
+rootSite：此值可根据device与deviceId值，返回不同的值，以便于做局部升级与测试
+webVersion：具体每一个运行中的apk，只接受指定的版本的主、次版本相同的
