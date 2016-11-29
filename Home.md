@@ -2,7 +2,7 @@ Welcome to the summer-android wiki!
 
 作业流程：
 * 于app中固定主网址，如：http://www.xxx.cn 或 https://wwww.xxx.cn，并更换app图标与app名称。
-* app在启动时，先取得 get http://wwww.xxx.cn/MobileConfig，其返回一个json格式，主要内容有：
+* app在启动时，先取得 get http://wwww.xxx.cn/MobileConfig?device=android|iphone&deviceId=(macAddr)，其返回一个json格式，主要内容有：
 ```
 // 根站点
 private String rootSite = "http://127.0.0.1/";
